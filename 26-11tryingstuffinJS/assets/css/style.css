@@ -1,0 +1,203 @@
+@import url('https://fonts.googleapis.com/css2?family=Changa:wght@200..800&display=swap');
+
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    /* height: 1000px; */
+    background: linear-gradient(138deg, rgb(250, 233, 233) 0%, rgba(228, 250, 255, 1) 100%);
+    font-family: "Changa", sans-serif;
+
+}
+
+img {
+    max-width: 100%;
+}
+
+.container {
+    width: 80%;
+    margin: 0 auto;
+}
+
+
+.card img {
+    height: 300px;
+    border-radius: 50%;
+    border: 3px solid rgb(193, 191, 191);
+    box-shadow: 0 0 2px;
+}
+
+.card {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    justify-items: center;
+    margin-top: 15px;
+    border: 1px solid #000;
+    border-radius: 20px;
+    background-color: #effcfb;
+    box-shadow: 0px 0px 2px;
+    padding: 15px 25px 15px;
+    color: #000;
+}
+
+.card h1,
+h2,
+h3 {
+    margin: 0px;
+    padding: 10px;
+}
+
+.sidebar a {
+    text-decoration: none;
+    color: black;
+    border: 1px solid white;
+    border-radius: 20px;
+    background-color: white;
+    padding: 8px;
+}
+
+.sidebar {
+    background-color: #effcfb;
+    position: fixed;
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    height: 100%;
+    top: 0px;
+    align-items: center;
+    text-align: center;
+    width: 10%;
+    padding: 5px;
+    border-radius: 100px;
+    margin-left: 8px;
+
+
+}
+
+.easteregg {
+    width: 100%;
+    text-align: center;
+    color: rgb(201, 219, 235);
+    margin-top: 120vh;
+}
+
+.menu {
+    border: 1px solid rgb(0, 0, 0);
+    width: fit-content;
+    padding: 5px;
+    display: none;
+    position: fixed;
+    grid-template-columns: repeat(1, 1fr);
+    text-align: center;
+    background-color: rgb(219, 252, 252);
+    box-shadow: 0px 0px 30px;
+
+}
+
+.menu tr,
+td {
+    border: 1px solid black;
+    border-spacing: 5px;
+}
+
+
+.menu a {
+    text-decoration: none;
+    color: black;
+}
+
+.title {
+    width: 80%;
+    margin: 0 auto;
+    text-align: center;
+    margin-top: 20%;
+
+}
+
+.title a {
+    text-decoration: none;
+    color: black;
+    font-size: 28px;
+}
+
+.contacttitle {
+    list-style-type: none;
+}
+
+.back {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    gap: 100px;
+
+}
+
+.back a {
+    font-size: 28px;
+    text-decoration: none;
+    color: #000;
+    border: 2px solid #000;
+    box-shadow: 0px 0px 3px;
+    padding: 10px;
+    border-radius: 15px;
+    background-color: #fff;
+}
+
+
+.list button {
+    margin-bottom: 15px;
+    border: 1px solid #eee;
+    background-color: #effcfb;
+    padding: 5px;
+    cursor: pointer;
+    border-radius: 50px;
+}
+
+
+.one {
+    display: flex;
+    gap: 400px;
+}
+
+.hideinsta {
+    display: none;
+}
+
+.two {
+    display: flex;
+    gap: 400px;
+}
+
+.hidewhats {
+    display: none;
+}
+
+.three {
+    display: flex;
+    gap: 450px;
+}
+
+.hideemail {
+    display: none;
+}
+
+.float {
+    position: fixed;
+    bottom: 50px;
+    left: 15px;
+
+}
+
+.float a {
+    font-size: 20px;
+    text-decoration: none;
+    color: #000;
+    border: 2px solid #000;
+    box-shadow: 0px 0px 3px;
+    padding: 10px;
+    border-radius: 15px;
+    background-color: #fff;
+}
